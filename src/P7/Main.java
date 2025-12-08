@@ -6,7 +6,7 @@ public class Main {
         System.out.println("======== Soal 1 ========");
        Soal1 S1 = new Soal1();
        S1.merk = "BMW";
-       S1.tahun = 1990;
+       S1.tahun = 1970;
        S1.view();
        
        System.out.println("======== Soal 2 ========");
